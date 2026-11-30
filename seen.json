@@ -7,6 +7,7 @@
     "ISS portal|https://iss.attract.reachmee.com/jobs/3782-liker-du-a-vaere-i-aktivitet-pa-jobb-vi-soker",
     "Norwegian (Red Handling)|https://careers.norwegian.com/job/Gardermoen-Lead-Customer-Service-Agent%2C-OSL-2060/1376887057/",
     "Norwegian (Red Handling)|successfactors|3133",
+    "Norwegian (Red Handling)|successfactors|3154",
     "Vy karriere|webcruiter|5164307165"
   ],
   "fail": {
@@ -21,26 +22,32 @@
   },
   "alerts": [
     {
+      "time": "2026-11-30T15:53:02+00:00",
+      "target": "Norwegian (Red Handling)",
+      "text": "Customer Service Agent OSL ( March - October 2027 ) · frist 01.01.2027 · 75 % · vikariat",
+      "link": "https://careers.norwegian.com/job-invite/3154/"
+    },
+    {
       "time": "2026-11-06T11:24:25+00:00",
       "target": "Norwegian (Red Handling)",
       "text": "Lead Customer Service Agent, OSL",
       "link": "https://careers.norwegian.com/job/Gardermoen-Lead-Customer-Service-Agent%2C-OSL-2060/1376887057/"
     }
   ],
-  "heartbeat_week": "2026-W48",
+  "heartbeat_week": "2026-W49",
   "last_counts": {
-    "Vy karriere": 24,
-    "ISS portal": 14,
+    "Vy karriere": 19,
+    "ISS portal": 19,
     "SAS Ground Handling": 1,
-    "Norwegian (Red Handling)": 12,
-    "Widerøe Ground Handling": 4,
-    "Avinor": 20,
-    "Aviator": 4,
+    "Norwegian (Red Handling)": 15,
+    "Widerøe Ground Handling": 6,
+    "Avinor": 18,
+    "Aviator": 5,
     "NAV arbeidsplassen": null
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "fec3c7ff-d2a0-4186-9f14-f4ad5862a0d2",
+      "cursor": "d0254afc-cbea-46ea-95a4-ca2cb5eb64dc",
       "open": {}
     }
   }

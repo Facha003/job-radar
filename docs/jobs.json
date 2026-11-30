@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T04:15:03+00:00",
+  "generated": "2026-11-30T15:53:04+00:00",
   "jobs": [
     {
       "key": "Norwegian (Red Handling)|successfactors|3133",
@@ -28,6 +28,29 @@
         1,
         3
       ]
+    },
+    {
+      "key": "Norwegian (Red Handling)|successfactors|3154",
+      "target": "Norwegian (Red Handling)",
+      "first_seen": "2026-11-30T15:53:02+00:00",
+      "deadline": "2027-01-01",
+      "text": "Customer Service Agent OSL ( March - October 2027 )",
+      "title": "Customer Service Agent OSL ( March - October 2027 )",
+      "link": "https://careers.norwegian.com/job-invite/3154/",
+      "last_seen": "2026-11-30T15:53:04+00:00",
+      "state": "open",
+      "closed_at": null,
+      "details": {
+        "percent": "75 %",
+        "contract": "VIKARIAT",
+        "tags": [
+          "NORSK",
+          "ENGELSK"
+        ],
+        "read": "2026-11-30"
+      },
+      "details_tried": "2026-11-30",
+      "issue": 29
     }
   ]
 }
