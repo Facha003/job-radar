@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T09:51:11+00:00",
+  "generated": "2026-12-07T23:31:12+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 23,
+      "listings": 22,
       "open": []
     },
     {
@@ -28,7 +28,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 22,
+      "listings": 21,
       "open": []
     },
     {
@@ -41,7 +41,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 1,
+      "listings": 2,
       "open": []
     },
     {
@@ -54,7 +54,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 3,
-      "listings": 18,
+      "listings": 19,
       "open": [
         {
           "key": "Norwegian (Red Handling)|successfactors|3154",
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 4,
+      "listings": 3,
       "open": []
     },
     {
@@ -204,7 +204,8 @@
     "2026-12-06T10:37:54+00:00",
     "2026-12-06T18:53:45+00:00",
     "2026-12-07T01:08:04+00:00",
-    "2026-12-07T09:51:11+00:00"
+    "2026-12-07T09:51:11+00:00",
+    "2026-12-07T23:31:12+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -246,6 +247,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-07T23:31:12+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-07T09:51:11+00:00",
       "type": "check",
@@ -1750,6 +1758,20 @@
         "wideroe": 6,
         "avinor": 16,
         "aviator": 4,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-07T23:31:12+00:00",
+      "n": {
+        "vy": 22,
+        "iss": 21,
+        "sas": 2,
+        "norwegian": 19,
+        "wideroe": 6,
+        "avinor": 16,
+        "aviator": 3,
         "nav": null
       },
       "fail": []
