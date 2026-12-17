@@ -8,6 +8,7 @@
     "Norwegian (Red Handling)|https://careers.norwegian.com/job/Gardermoen-Lead-Customer-Service-Agent%2C-OSL-2060/1376887057/",
     "Norwegian (Red Handling)|successfactors|3133",
     "Norwegian (Red Handling)|successfactors|3154",
+    "Norwegian (Red Handling)|successfactors|3165",
     "Vy karriere|webcruiter|5164307165"
   ],
   "fail": {
@@ -21,6 +22,12 @@
     "NAV arbeidsplassen": 0
   },
   "alerts": [
+    {
+      "time": "2026-12-17T13:49:59+00:00",
+      "target": "Norwegian (Red Handling)",
+      "text": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv] · vikariat",
+      "link": "https://careers.norwegian.com/job-invite/3165/"
+    },
     {
       "time": "2026-11-30T15:53:02+00:00",
       "target": "Norwegian (Red Handling)",
@@ -47,7 +54,7 @@
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "76a9d4b7-8996-4be0-bfed-71928a4327fd",
+      "cursor": "124613ef-0573-47fb-a370-3b1ea8efe56c",
       "open": {}
     }
   }
