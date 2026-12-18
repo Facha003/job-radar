@@ -15,7 +15,7 @@
   "fail": {
     "Vy karriere": 0,
     "ISS portal": 0,
-    "SAS Ground Handling": 1,
+    "SAS Ground Handling": 0,
     "Norwegian (Red Handling)": 0,
     "Widerøe Ground Handling": 0,
     "Avinor": 0,
@@ -61,7 +61,7 @@
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "950e4553-53e7-49f6-98b4-bd583583de75",
+      "cursor": "b3958914-ff90-4ddc-8128-e289e42a5a35",
       "open": {}
     }
   }
