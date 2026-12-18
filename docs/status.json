@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T19:07:50+00:00",
+  "generated": "2026-12-18T22:49:15+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -57,15 +57,6 @@
       "listings": 23,
       "open": [
         {
-          "key": "Norwegian (Red Handling)|successfactors|3165",
-          "text": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "title": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "link": "https://careers.norwegian.com/job-invite/3165/",
-          "deadline": null,
-          "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3165",
-          "details_tried": "2026-12-18"
-        },
-        {
           "key": "Norwegian (Red Handling)|successfactors|3154",
           "text": "Customer Service Agent OSL ( March - October 2027 )",
           "title": "Customer Service Agent OSL ( March - October 2027 )",
@@ -74,12 +65,18 @@
           "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3154"
         },
         {
+          "key": "Norwegian (Red Handling)|successfactors|3165",
+          "text": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+          "title": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+          "link": "https://careers.norwegian.com/job-invite/3165/",
+          "deadline": null
+        },
+        {
           "key": "Norwegian (Red Handling)|successfactors|3166",
           "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
           "title": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
           "link": "https://careers.norwegian.com/job-invite/3166/",
-          "deadline": null,
-          "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3166"
+          "deadline": "2027-01-24"
         }
       ]
     },
@@ -89,11 +86,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 7,
+      "error": "tidsavbrudd (siden svarte ikke)",
       "open": []
     },
     {
@@ -258,7 +255,8 @@
     "2026-12-18T01:48:08+00:00",
     "2026-12-18T07:25:59+00:00",
     "2026-12-18T14:21:16+00:00",
-    "2026-12-18T19:07:50+00:00"
+    "2026-12-18T19:07:50+00:00",
+    "2026-12-18T22:49:15+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -300,6 +298,20 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-18T22:49:15+00:00",
+      "type": "fail",
+      "target": "Widerøe Ground Handling",
+      "text": "tidsavbrudd (siden svarte ikke)",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-18T22:49:15+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 3 ledig, 1 feilet",
+      "link": ""
+    },
     {
       "t": "2026-12-18T19:07:50+00:00",
       "type": "back",
@@ -2361,6 +2373,21 @@
         "nav": null
       },
       "fail": []
+    },
+    {
+      "t": "2026-12-18T22:49:15+00:00",
+      "n": {
+        "vy": 25,
+        "iss": 10,
+        "sas": 2,
+        "norwegian": 23,
+        "avinor": 25,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": [
+        "wideroe"
+      ]
     }
   ]
 }
