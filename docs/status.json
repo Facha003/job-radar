@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T07:25:59+00:00",
+  "generated": "2026-12-18T14:21:16+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -28,7 +28,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 9,
+      "listings": 10,
       "open": []
     },
     {
@@ -37,11 +37,11 @@
       "label": "SAS GH · SERVICEMEDARBEIDER",
       "sub": "INNSJEKK OG GATE / OSL",
       "url": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 2,
+      "error": "tidsavbrudd (siden svarte ikke)",
       "open": []
     },
     {
@@ -52,9 +52,9 @@
       "url": "https://careers.norwegian.com/search/?q=&locationsearch=Gardermoen",
       "ok": true,
       "consecutive_failures": 0,
-      "new_hits": 0,
-      "total_seen": 4,
-      "listings": 20,
+      "new_hits": 1,
+      "total_seen": 5,
+      "listings": 23,
       "open": [
         {
           "key": "Norwegian (Red Handling)|successfactors|3165",
@@ -72,6 +72,23 @@
           "link": "https://careers.norwegian.com/job-invite/3154/",
           "deadline": null,
           "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3154"
+        },
+        {
+          "key": "Norwegian (Red Handling)|successfactors|3166",
+          "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+          "title": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+          "link": "https://careers.norwegian.com/job-invite/3166/",
+          "deadline": "2027-01-24",
+          "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3166",
+          "details_tried": "2026-12-18",
+          "details": {
+            "percent": "",
+            "contract": "VIKARIAT",
+            "tags": [
+              "SKIFT"
+            ],
+            "read": "2026-12-18"
+          }
         }
       ]
     },
@@ -98,7 +115,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 19,
+      "listings": 22,
       "open": []
     },
     {
@@ -129,6 +146,12 @@
     }
   ],
   "recent_alerts": [
+    {
+      "time": "2026-12-18T14:21:16+00:00",
+      "target": "Norwegian (Red Handling)",
+      "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv] · frist 24.01.2027 · vikariat",
+      "link": "https://careers.norwegian.com/job-invite/3166/"
+    },
     {
       "time": "2026-12-17T13:49:59+00:00",
       "target": "Norwegian (Red Handling)",
@@ -242,7 +265,8 @@
     "2026-12-17T18:46:23+00:00",
     "2026-12-17T22:36:45+00:00",
     "2026-12-18T01:48:08+00:00",
-    "2026-12-18T07:25:59+00:00"
+    "2026-12-18T07:25:59+00:00",
+    "2026-12-18T14:21:16+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -284,6 +308,27 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-18T14:21:16+00:00",
+      "type": "new",
+      "target": "Norwegian (Red Handling)",
+      "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv] · frist 24.01.2027 · vikariat",
+      "link": "https://careers.norwegian.com/job-invite/3166/"
+    },
+    {
+      "t": "2026-12-18T14:21:16+00:00",
+      "type": "fail",
+      "target": "SAS Ground Handling",
+      "text": "tidsavbrudd (siden svarte ikke)",
+      "link": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen"
+    },
+    {
+      "t": "2026-12-18T14:21:16+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 3 ledig, 1 feilet",
+      "link": ""
+    },
     {
       "t": "2026-12-18T07:25:59+00:00",
       "type": "check",
@@ -2281,6 +2326,21 @@
         "nav": null
       },
       "fail": []
+    },
+    {
+      "t": "2026-12-18T14:21:16+00:00",
+      "n": {
+        "vy": 26,
+        "iss": 10,
+        "norwegian": 23,
+        "wideroe": 7,
+        "avinor": 22,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": [
+        "sas"
+      ]
     }
   ]
 }

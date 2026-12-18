@@ -9,12 +9,13 @@
     "Norwegian (Red Handling)|successfactors|3133",
     "Norwegian (Red Handling)|successfactors|3154",
     "Norwegian (Red Handling)|successfactors|3165",
+    "Norwegian (Red Handling)|successfactors|3166",
     "Vy karriere|webcruiter|5164307165"
   ],
   "fail": {
     "Vy karriere": 0,
     "ISS portal": 0,
-    "SAS Ground Handling": 0,
+    "SAS Ground Handling": 1,
     "Norwegian (Red Handling)": 0,
     "Widerøe Ground Handling": 0,
     "Avinor": 0,
@@ -22,6 +23,12 @@
     "NAV arbeidsplassen": 0
   },
   "alerts": [
+    {
+      "time": "2026-12-18T14:21:16+00:00",
+      "target": "Norwegian (Red Handling)",
+      "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv] · frist 24.01.2027 · vikariat",
+      "link": "https://careers.norwegian.com/job-invite/3166/"
+    },
     {
       "time": "2026-12-17T13:49:59+00:00",
       "target": "Norwegian (Red Handling)",
@@ -54,7 +61,7 @@
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "ea2bb50f-0fd0-4c32-9dd4-bd404591e095",
+      "cursor": "950e4553-53e7-49f6-98b4-bd583583de75",
       "open": {}
     }
   }

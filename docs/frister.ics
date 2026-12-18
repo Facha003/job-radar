@@ -24,4 +24,21 @@ DESCRIPTION:Søknadsfrist i morgen: Customer Service Agent OSL ( March - Oc
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:478ab46dc726900261b3@jobbradar
+DTSTAMP:20261218T142116Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Søknadsfrist: Lead Customer Service Agent\, CPH ( March - October 
+ 2027 )  [sted ikke bekreftet\, sjekk selv] (NORWEGIAN · RED HANDLING)
+DESCRIPTION:https://careers.norwegian.com/job-invite/3166/
+URL:https://careers.norwegian.com/job-invite/3166/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Søknadsfrist i morgen: Lead Customer Service Agent\, CPH ( Mar
+ ch - October 2027 )  [sted ikke bekreftet\, sjekk selv]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
