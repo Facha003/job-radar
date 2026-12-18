@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T22:36:45+00:00",
+  "generated": "2026-12-18T01:48:08+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -28,7 +28,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 13,
+      "listings": 9,
       "open": []
     },
     {
@@ -63,7 +63,17 @@
           "link": "https://careers.norwegian.com/job-invite/3165/",
           "deadline": null,
           "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3165",
-          "details_tried": "2026-12-17"
+          "details_tried": "2026-12-18",
+          "details": {
+            "percent": "",
+            "contract": "VIKARIAT",
+            "tags": [
+              "NORSK",
+              "ENGELSK",
+              "SKIFT"
+            ],
+            "read": "2026-12-18"
+          }
         },
         {
           "key": "Norwegian (Red Handling)|successfactors|3154",
@@ -240,7 +250,8 @@
     "2026-12-17T06:40:01+00:00",
     "2026-12-17T13:49:59+00:00",
     "2026-12-17T18:46:23+00:00",
-    "2026-12-17T22:36:45+00:00"
+    "2026-12-17T22:36:45+00:00",
+    "2026-12-18T01:48:08+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -282,6 +293,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-18T01:48:08+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 2 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-17T22:36:45+00:00",
       "type": "check",
@@ -2229,6 +2247,20 @@
       "n": {
         "vy": 26,
         "iss": 13,
+        "sas": 2,
+        "norwegian": 20,
+        "wideroe": 7,
+        "avinor": 18,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-18T01:48:08+00:00",
+      "n": {
+        "vy": 26,
+        "iss": 9,
         "sas": 2,
         "norwegian": 20,
         "wideroe": 7,
