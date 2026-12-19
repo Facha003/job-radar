@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T13:16:17+00:00",
+  "generated": "2026-12-19T17:44:20+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -37,11 +37,11 @@
       "label": "SAS GH · SERVICEMEDARBEIDER",
       "sub": "INNSJEKK OG GATE / OSL",
       "url": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen",
-      "ok": false,
-      "consecutive_failures": 1,
+      "ok": true,
+      "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "error": "tidsavbrudd (siden svarte ikke)",
+      "listings": 2,
       "open": []
     },
     {
@@ -245,7 +245,8 @@
     "2026-12-18T22:49:15+00:00",
     "2026-12-19T01:45:48+00:00",
     "2026-12-19T07:07:15+00:00",
-    "2026-12-19T13:16:17+00:00"
+    "2026-12-19T13:16:17+00:00",
+    "2026-12-19T17:44:20+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -287,6 +288,20 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-19T17:44:20+00:00",
+      "type": "back",
+      "target": "SAS Ground Handling",
+      "text": "virker igjen etter 1 feilet sjekk",
+      "link": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen"
+    },
+    {
+      "t": "2026-12-19T17:44:20+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-19T13:16:17+00:00",
       "type": "fail",
@@ -2469,6 +2484,20 @@
       "fail": [
         "sas"
       ]
+    },
+    {
+      "t": "2026-12-19T17:44:20+00:00",
+      "n": {
+        "vy": 25,
+        "iss": 10,
+        "sas": 2,
+        "norwegian": 23,
+        "wideroe": 7,
+        "avinor": 23,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": []
     }
   ]
 }
