@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T22:49:15+00:00",
+  "generated": "2026-12-19T01:45:48+00:00",
   "jobs": [
     {
       "key": "Norwegian (Red Handling)|successfactors|3133",
@@ -37,7 +37,7 @@
       "text": "Customer Service Agent OSL ( March - October 2027 )",
       "title": "Customer Service Agent OSL ( March - October 2027 )",
       "link": "https://careers.norwegian.com/job-invite/3154/",
-      "last_seen": "2026-12-18T22:49:15+00:00",
+      "last_seen": "2026-12-19T01:45:48+00:00",
       "state": "open",
       "closed_at": null,
       "details": {
@@ -61,8 +61,8 @@
       "title": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
       "link": "https://careers.norwegian.com/job-invite/3165/",
       "last_seen": "2026-12-18T19:07:50+00:00",
-      "state": "open",
-      "closed_at": null,
+      "state": "closed",
+      "closed_at": "2026-12-19T01:45:48+00:00",
       "details": {
         "percent": "",
         "contract": "VIKARIAT",
@@ -74,8 +74,7 @@
         "read": "2026-12-18"
       },
       "details_tried": "2026-12-18",
-      "issue": 33,
-      "missed": 1
+      "issue": 33
     },
     {
       "key": "Norwegian (Red Handling)|successfactors|3166",
@@ -86,8 +85,8 @@
       "title": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
       "link": "https://careers.norwegian.com/job-invite/3166/",
       "last_seen": "2026-12-18T19:07:50+00:00",
-      "state": "open",
-      "closed_at": null,
+      "state": "closed",
+      "closed_at": "2026-12-19T01:45:48+00:00",
       "details": {
         "percent": "",
         "contract": "VIKARIAT",
@@ -97,8 +96,7 @@
         "read": "2026-12-18"
       },
       "details_tried": "2026-12-18",
-      "issue": 34,
-      "missed": 1
+      "issue": 34
     }
   ]
 }

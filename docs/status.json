@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T22:49:15+00:00",
+  "generated": "2026-12-19T01:45:48+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -63,20 +63,6 @@
           "link": "https://careers.norwegian.com/job-invite/3154/",
           "deadline": null,
           "detail_link": "https://career2.successfactors.eu/career?company=norwegiana&career_ns=job_listing&career_job_req_id=3154"
-        },
-        {
-          "key": "Norwegian (Red Handling)|successfactors|3165",
-          "text": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "title": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "link": "https://careers.norwegian.com/job-invite/3165/",
-          "deadline": null
-        },
-        {
-          "key": "Norwegian (Red Handling)|successfactors|3166",
-          "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "title": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
-          "link": "https://careers.norwegian.com/job-invite/3166/",
-          "deadline": "2027-01-24"
         }
       ]
     },
@@ -86,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": false,
-      "consecutive_failures": 1,
+      "ok": true,
+      "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "error": "tidsavbrudd (siden svarte ikke)",
+      "listings": 7,
       "open": []
     },
     {
@@ -103,7 +89,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 25,
+      "listings": 23,
       "open": []
     },
     {
@@ -256,7 +242,8 @@
     "2026-12-18T07:25:59+00:00",
     "2026-12-18T14:21:16+00:00",
     "2026-12-18T19:07:50+00:00",
-    "2026-12-18T22:49:15+00:00"
+    "2026-12-18T22:49:15+00:00",
+    "2026-12-19T01:45:48+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -298,6 +285,34 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-19T01:45:48+00:00",
+      "type": "closed",
+      "target": "Norwegian (Red Handling)",
+      "text": "Customer Service Agent CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+      "link": "https://careers.norwegian.com/job-invite/3165/"
+    },
+    {
+      "t": "2026-12-19T01:45:48+00:00",
+      "type": "closed",
+      "target": "Norwegian (Red Handling)",
+      "text": "Lead Customer Service Agent, CPH ( March - October 2027 )  [sted ikke bekreftet, sjekk selv]",
+      "link": "https://careers.norwegian.com/job-invite/3166/"
+    },
+    {
+      "t": "2026-12-19T01:45:48+00:00",
+      "type": "back",
+      "target": "Widerøe Ground Handling",
+      "text": "virker igjen etter 1 feilet sjekk",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-19T01:45:48+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-18T22:49:15+00:00",
       "type": "fail",
@@ -2388,6 +2403,20 @@
       "fail": [
         "wideroe"
       ]
+    },
+    {
+      "t": "2026-12-19T01:45:48+00:00",
+      "n": {
+        "vy": 25,
+        "iss": 10,
+        "sas": 2,
+        "norwegian": 23,
+        "wideroe": 7,
+        "avinor": 23,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": []
     }
   ]
 }
