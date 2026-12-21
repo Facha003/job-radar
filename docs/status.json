@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T22:36:58+00:00",
+  "generated": "2026-12-21T01:35:29+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 25,
+      "listings": 24,
       "open": []
     },
     {
@@ -37,11 +37,11 @@
       "label": "SAS GH · SERVICEMEDARBEIDER",
       "sub": "INNSJEKK OG GATE / OSL",
       "url": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 2,
+      "error": "tidsavbrudd (siden svarte ikke)",
       "open": []
     },
     {
@@ -72,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 7,
+      "error": "HTTP 403 Forbidden",
       "open": []
     },
     {
@@ -253,7 +253,8 @@
     "2026-12-20T08:41:43+00:00",
     "2026-12-20T14:53:43+00:00",
     "2026-12-20T19:14:49+00:00",
-    "2026-12-20T22:36:58+00:00"
+    "2026-12-20T22:36:58+00:00",
+    "2026-12-21T01:35:29+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -295,6 +296,27 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-21T01:35:29+00:00",
+      "type": "fail",
+      "target": "SAS Ground Handling",
+      "text": "tidsavbrudd (siden svarte ikke)",
+      "link": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen"
+    },
+    {
+      "t": "2026-12-21T01:35:29+00:00",
+      "type": "fail",
+      "target": "Widerøe Ground Handling",
+      "text": "HTTP 403 Forbidden",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-21T01:35:29+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig, 2 feilet",
+      "link": ""
+    },
     {
       "t": "2026-12-20T22:36:58+00:00",
       "type": "check",
@@ -2667,6 +2689,21 @@
         "nav": null
       },
       "fail": []
+    },
+    {
+      "t": "2026-12-21T01:35:29+00:00",
+      "n": {
+        "vy": 24,
+        "iss": 10,
+        "norwegian": 23,
+        "avinor": 23,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": [
+        "sas",
+        "wideroe"
+      ]
     }
   ]
 }
