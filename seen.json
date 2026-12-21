@@ -17,7 +17,7 @@
     "ISS portal": 0,
     "SAS Ground Handling": 0,
     "Norwegian (Red Handling)": 0,
-    "Widerøe Ground Handling": 0,
+    "Widerøe Ground Handling": 1,
     "Avinor": 0,
     "Aviator": 0,
     "NAV arbeidsplassen": 0
@@ -61,7 +61,7 @@
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "b030ff47-9915-4883-9245-7cdbf9fa5c11",
+      "cursor": "fb3afdf5-dba2-421e-b762-de6754591a72",
       "open": {}
     }
   }
