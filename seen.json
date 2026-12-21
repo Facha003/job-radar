@@ -15,9 +15,9 @@
   "fail": {
     "Vy karriere": 0,
     "ISS portal": 0,
-    "SAS Ground Handling": 1,
+    "SAS Ground Handling": 0,
     "Norwegian (Red Handling)": 0,
-    "Widerøe Ground Handling": 1,
+    "Widerøe Ground Handling": 0,
     "Avinor": 0,
     "Aviator": 0,
     "NAV arbeidsplassen": 0
@@ -48,20 +48,20 @@
       "link": "https://careers.norwegian.com/job/Gardermoen-Lead-Customer-Service-Agent%2C-OSL-2060/1376887057/"
     }
   ],
-  "heartbeat_week": "2026-W51",
+  "heartbeat_week": "2026-W52",
   "last_counts": {
-    "Vy karriere": 26,
-    "ISS portal": 16,
-    "SAS Ground Handling": 2,
-    "Norwegian (Red Handling)": 20,
-    "Widerøe Ground Handling": 8,
-    "Avinor": 14,
-    "Aviator": 4,
+    "Vy karriere": 24,
+    "ISS portal": 10,
+    "SAS Ground Handling": 1,
+    "Norwegian (Red Handling)": 23,
+    "Widerøe Ground Handling": 7,
+    "Avinor": 23,
+    "Aviator": 3,
     "NAV arbeidsplassen": null
   },
   "sources": {
     "NAV arbeidsplassen": {
-      "cursor": "184a0505-74da-41ae-a500-3cb23f0318d3",
+      "cursor": "b030ff47-9915-4883-9245-7cdbf9fa5c11",
       "open": {}
     }
   }
