@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T14:36:12+00:00",
+  "generated": "2026-12-22T20:36:06+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 27,
+      "listings": 28,
       "open": []
     },
     {
@@ -37,11 +37,11 @@
       "label": "SAS GH · SERVICEMEDARBEIDER",
       "sub": "INNSJEKK OG GATE / OSL",
       "url": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 10,
+      "error": "tidsavbrudd (siden svarte ikke)",
       "open": []
     },
     {
@@ -54,7 +54,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 26,
+      "listings": 27,
       "open": [
         {
           "key": "Norwegian (Red Handling)|successfactors|3154",
@@ -72,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 8,
+      "error": "HTTP 403 Forbidden",
       "open": []
     },
     {
@@ -259,7 +259,8 @@
     "2026-12-21T17:50:34+00:00",
     "2026-12-21T23:56:58+00:00",
     "2026-12-22T06:33:01+00:00",
-    "2026-12-22T14:36:12+00:00"
+    "2026-12-22T14:36:12+00:00",
+    "2026-12-22T20:36:06+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -301,6 +302,27 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-22T20:36:06+00:00",
+      "type": "fail",
+      "target": "SAS Ground Handling",
+      "text": "tidsavbrudd (siden svarte ikke)",
+      "link": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen"
+    },
+    {
+      "t": "2026-12-22T20:36:06+00:00",
+      "type": "fail",
+      "target": "Widerøe Ground Handling",
+      "text": "HTTP 403 Forbidden",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-22T20:36:06+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig, 2 feilet",
+      "link": ""
+    },
     {
       "t": "2026-12-22T14:36:12+00:00",
       "type": "check",
@@ -2843,6 +2865,21 @@
         "nav": null
       },
       "fail": []
+    },
+    {
+      "t": "2026-12-22T20:36:06+00:00",
+      "n": {
+        "vy": 28,
+        "iss": 12,
+        "norwegian": 27,
+        "avinor": 30,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": [
+        "sas",
+        "wideroe"
+      ]
     }
   ]
 }
