@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:33:01+00:00",
+  "generated": "2026-12-22T14:36:12+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 25,
+      "listings": 27,
       "open": []
     },
     {
@@ -28,7 +28,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 11,
+      "listings": 12,
       "open": []
     },
     {
@@ -54,7 +54,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 23,
+      "listings": 26,
       "open": [
         {
           "key": "Norwegian (Red Handling)|successfactors|3154",
@@ -76,7 +76,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 7,
+      "listings": 8,
       "open": []
     },
     {
@@ -89,7 +89,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 28,
+      "listings": 30,
       "open": []
     },
     {
@@ -258,7 +258,8 @@
     "2026-12-21T07:55:50+00:00",
     "2026-12-21T17:50:34+00:00",
     "2026-12-21T23:56:58+00:00",
-    "2026-12-22T06:33:01+00:00"
+    "2026-12-22T06:33:01+00:00",
+    "2026-12-22T14:36:12+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -300,6 +301,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-22T14:36:12+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-22T06:33:01+00:00",
       "type": "check",
@@ -2817,6 +2825,20 @@
         "norwegian": 23,
         "wideroe": 7,
         "avinor": 28,
+        "aviator": 3,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-22T14:36:12+00:00",
+      "n": {
+        "vy": 27,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 26,
+        "wideroe": 8,
+        "avinor": 30,
         "aviator": 3,
         "nav": null
       },
