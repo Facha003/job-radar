@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:22:51+00:00",
+  "generated": "2026-12-24T06:34:37+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -72,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": true,
-      "consecutive_failures": 0,
+      "ok": false,
+      "consecutive_failures": 1,
       "new_hits": 0,
       "total_seen": 0,
-      "listings": 8,
+      "error": "HTTP 403 Forbidden",
       "open": []
     },
     {
@@ -265,7 +265,8 @@
     "2026-12-23T06:41:35+00:00",
     "2026-12-23T14:26:03+00:00",
     "2026-12-23T20:08:40+00:00",
-    "2026-12-24T00:22:51+00:00"
+    "2026-12-24T00:22:51+00:00",
+    "2026-12-24T06:34:37+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -307,6 +308,20 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-24T06:34:37+00:00",
+      "type": "fail",
+      "target": "Widerøe Ground Handling",
+      "text": "HTTP 403 Forbidden",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-24T06:34:37+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig, 1 feilet",
+      "link": ""
+    },
     {
       "t": "2026-12-24T00:22:51+00:00",
       "type": "check",
@@ -1342,13 +1357,6 @@
       "target": "",
       "text": "8 kilder sjekket, 1 ledig",
       "link": ""
-    },
-    {
-      "t": "2026-11-06T11:24:25+00:00",
-      "type": "new",
-      "target": "Norwegian (Red Handling)",
-      "text": "Lead Customer Service Agent, OSL",
-      "link": "https://careers.norwegian.com/job/Gardermoen-Lead-Customer-Service-Agent%2C-OSL-2060/1376887057/"
     }
   ],
   "history": [
@@ -3004,6 +3012,21 @@
         "nav": null
       },
       "fail": []
+    },
+    {
+      "t": "2026-12-24T06:34:37+00:00",
+      "n": {
+        "vy": 30,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 27,
+        "avinor": 32,
+        "aviator": 4,
+        "nav": null
+      },
+      "fail": [
+        "wideroe"
+      ]
     }
   ]
 }
