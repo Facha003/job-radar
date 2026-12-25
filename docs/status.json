@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T06:41:45+00:00",
+  "generated": "2026-12-25T14:20:47+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -270,7 +270,8 @@
     "2026-12-24T14:25:02+00:00",
     "2026-12-24T20:12:27+00:00",
     "2026-12-25T00:21:02+00:00",
-    "2026-12-25T06:41:45+00:00"
+    "2026-12-25T06:41:45+00:00",
+    "2026-12-25T14:20:47+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -312,6 +313,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-25T14:20:47+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-25T06:41:45+00:00",
       "type": "check",
@@ -1354,13 +1362,6 @@
       "target": "",
       "text": "8 kilder sjekket, 1 ledig",
       "link": ""
-    },
-    {
-      "t": "2026-11-15T15:38:14+00:00",
-      "type": "deadline",
-      "target": "Norwegian (Red Handling)",
-      "text": "Frist funnet 20.11.2026: Lead Customer Service Agent, OSL",
-      "link": "https://careers.norwegian.com/job-invite/3133/"
     }
   ],
   "history": [
@@ -3076,6 +3077,20 @@
     },
     {
       "t": "2026-12-25T06:41:45+00:00",
+      "n": {
+        "vy": 35,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 27,
+        "wideroe": 8,
+        "avinor": 32,
+        "aviator": 4,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-25T14:20:47+00:00",
       "n": {
         "vy": 35,
         "iss": 12,
