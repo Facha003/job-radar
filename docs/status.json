@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:12:27+00:00",
+  "generated": "2026-12-25T00:21:02+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 30,
+      "listings": 35,
       "open": []
     },
     {
@@ -268,7 +268,8 @@
     "2026-12-24T00:22:51+00:00",
     "2026-12-24T06:34:37+00:00",
     "2026-12-24T14:25:02+00:00",
-    "2026-12-24T20:12:27+00:00"
+    "2026-12-24T20:12:27+00:00",
+    "2026-12-25T00:21:02+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -310,6 +311,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-25T00:21:02+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-24T20:12:27+00:00",
       "type": "check",
@@ -1348,13 +1356,6 @@
     },
     {
       "t": "2026-11-15T15:38:14+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 1 ledig",
-      "link": ""
-    },
-    {
-      "t": "2026-11-15T10:54:25+00:00",
       "type": "check",
       "target": "",
       "text": "8 kilder sjekket, 1 ledig",
@@ -3048,6 +3049,20 @@
       "t": "2026-12-24T20:12:27+00:00",
       "n": {
         "vy": 30,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 27,
+        "wideroe": 8,
+        "avinor": 32,
+        "aviator": 4,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-25T00:21:02+00:00",
+      "n": {
+        "vy": 35,
         "iss": 12,
         "sas": 10,
         "norwegian": 27,
