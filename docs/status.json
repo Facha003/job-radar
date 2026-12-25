@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:59:26+00:00",
+  "generated": "2026-12-25T23:52:49+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -15,7 +15,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 1,
-      "listings": 35,
+      "listings": 36,
       "open": []
     },
     {
@@ -54,7 +54,7 @@
       "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 5,
-      "listings": 27,
+      "listings": 26,
       "open": [
         {
           "key": "Norwegian (Red Handling)|successfactors|3154",
@@ -272,7 +272,8 @@
     "2026-12-25T00:21:02+00:00",
     "2026-12-25T06:41:45+00:00",
     "2026-12-25T14:20:47+00:00",
-    "2026-12-25T19:59:26+00:00"
+    "2026-12-25T19:59:26+00:00",
+    "2026-12-25T23:52:49+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -314,6 +315,13 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-25T23:52:49+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-25T19:59:26+00:00",
       "type": "check",
@@ -1352,13 +1360,6 @@
     },
     {
       "t": "2026-11-15T22:07:01+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 1 ledig",
-      "link": ""
-    },
-    {
-      "t": "2026-11-15T17:39:43+00:00",
       "type": "check",
       "target": "",
       "text": "8 kilder sjekket, 1 ledig",
@@ -3111,6 +3112,20 @@
         "iss": 12,
         "sas": 10,
         "norwegian": 27,
+        "wideroe": 8,
+        "avinor": 32,
+        "aviator": 4,
+        "nav": null
+      },
+      "fail": []
+    },
+    {
+      "t": "2026-12-25T23:52:49+00:00",
+      "n": {
+        "vy": 36,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 26,
         "wideroe": 8,
         "avinor": 32,
         "aviator": 4,
