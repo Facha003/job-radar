@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:21:49+00:00",
+  "generated": "2026-12-26T16:55:54+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -37,11 +37,11 @@
       "label": "SAS GH · SERVICEMEDARBEIDER",
       "sub": "INNSJEKK OG GATE / OSL",
       "url": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen",
-      "ok": false,
-      "consecutive_failures": 1,
+      "ok": true,
+      "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "error": "tidsavbrudd (siden svarte ikke)",
+      "listings": 10,
       "open": []
     },
     {
@@ -72,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": false,
-      "consecutive_failures": 1,
+      "ok": true,
+      "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "error": "HTTP 403 Forbidden",
+      "listings": 8,
       "open": []
     },
     {
@@ -275,7 +275,8 @@
     "2026-12-25T19:59:26+00:00",
     "2026-12-25T23:52:49+00:00",
     "2026-12-26T04:43:56+00:00",
-    "2026-12-26T11:21:49+00:00"
+    "2026-12-26T11:21:49+00:00",
+    "2026-12-26T16:55:54+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -317,6 +318,27 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-26T16:55:54+00:00",
+      "type": "back",
+      "target": "SAS Ground Handling",
+      "text": "virker igjen etter 1 feilet sjekk",
+      "link": "https://careers.sasgroup.net/search/?q=&locationsearch=Gardermoen"
+    },
+    {
+      "t": "2026-12-26T16:55:54+00:00",
+      "type": "back",
+      "target": "Widerøe Ground Handling",
+      "text": "virker igjen etter 1 feilet sjekk",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-26T16:55:54+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-26T11:21:49+00:00",
       "type": "fail",
@@ -1341,27 +1363,6 @@
     },
     {
       "t": "2026-11-17T20:00:00+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 1 ledig",
-      "link": ""
-    },
-    {
-      "t": "2026-11-17T11:31:39+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 1 ledig",
-      "link": ""
-    },
-    {
-      "t": "2026-11-17T02:52:55+00:00",
-      "type": "reminder",
-      "target": "Norwegian (Red Handling)",
-      "text": "Frist om 3 dager: Lead Customer Service Agent, OSL",
-      "link": "https://careers.norwegian.com/job-invite/3133/"
-    },
-    {
-      "t": "2026-11-17T02:52:55+00:00",
       "type": "check",
       "target": "",
       "text": "8 kilder sjekket, 1 ledig",
@@ -3163,6 +3164,20 @@
         "sas",
         "wideroe"
       ]
+    },
+    {
+      "t": "2026-12-26T16:55:54+00:00",
+      "n": {
+        "vy": 36,
+        "iss": 12,
+        "sas": 10,
+        "norwegian": 26,
+        "wideroe": 8,
+        "avinor": 32,
+        "aviator": 4,
+        "nav": null
+      },
+      "fail": []
     }
   ]
 }
