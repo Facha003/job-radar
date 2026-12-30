@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:53:34+00:00",
+  "generated": "2026-12-30T07:37:10+00:00",
   "channels": {
     "email": true,
     "push": true
@@ -72,11 +72,11 @@
       "label": "WIDERØE GROUND HANDLING",
       "sub": "INNSJEKK OG GATE / OSL · LUFTHANSA FRA OKT 2026",
       "url": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/",
-      "ok": false,
-      "consecutive_failures": 1,
+      "ok": true,
+      "consecutive_failures": 0,
       "new_hits": 0,
       "total_seen": 0,
-      "error": "tidsavbrudd (siden svarte ikke)",
+      "listings": 8,
       "open": []
     },
     {
@@ -289,7 +289,8 @@
     "2026-12-29T03:36:24+00:00",
     "2026-12-29T11:42:36+00:00",
     "2026-12-29T19:14:15+00:00",
-    "2026-12-30T00:53:34+00:00"
+    "2026-12-30T00:53:34+00:00",
+    "2026-12-30T07:37:10+00:00"
   ],
   "calendar": true,
   "windows": [
@@ -331,6 +332,20 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-30T07:37:10+00:00",
+      "type": "back",
+      "target": "Widerøe Ground Handling",
+      "text": "virker igjen etter 1 feilet sjekk",
+      "link": "https://jobbiwideroe.no/karriere-i-wideroe/bakkepersonell/"
+    },
+    {
+      "t": "2026-12-30T07:37:10+00:00",
+      "type": "check",
+      "target": "",
+      "text": "8 kilder sjekket, 1 ledig",
+      "link": ""
+    },
     {
       "t": "2026-12-30T00:53:34+00:00",
       "type": "fail",
@@ -1362,20 +1377,6 @@
     },
     {
       "t": "2026-11-22T11:56:32+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 0 ledig, 1 feilet",
-      "link": ""
-    },
-    {
-      "t": "2026-11-22T03:30:40+00:00",
-      "type": "check",
-      "target": "",
-      "text": "8 kilder sjekket, 0 ledig, 1 feilet",
-      "link": ""
-    },
-    {
-      "t": "2026-11-21T23:34:13+00:00",
       "type": "check",
       "target": "",
       "text": "8 kilder sjekket, 0 ledig, 1 feilet",
@@ -3375,6 +3376,20 @@
       "fail": [
         "wideroe"
       ]
+    },
+    {
+      "t": "2026-12-30T07:37:10+00:00",
+      "n": {
+        "vy": 38,
+        "iss": 11,
+        "sas": 10,
+        "norwegian": 25,
+        "wideroe": 8,
+        "avinor": 33,
+        "aviator": 5,
+        "nav": null
+      },
+      "fail": []
     }
   ]
 }
