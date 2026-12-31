@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:41:07+00:00",
+  "generated": "2026-12-31T01:59:12+00:00",
   "jobs": [
     {
       "key": "Norwegian (Red Handling)|successfactors|3133",
@@ -37,7 +37,7 @@
       "text": "Customer Service Agent OSL ( March - October 2027 )",
       "title": "Customer Service Agent OSL ( March - October 2027 )",
       "link": "https://careers.norwegian.com/job-invite/3154/",
-      "last_seen": "2026-12-30T21:41:07+00:00",
+      "last_seen": "2026-12-31T01:59:12+00:00",
       "state": "open",
       "closed_at": null,
       "details": {
@@ -52,6 +52,7 @@
       "details_tried": "2026-11-30",
       "issue": 29,
       "reminded": [
+        1,
         3
       ]
     },
